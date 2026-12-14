@@ -5,6 +5,7 @@ from PySide6.QtQml import QQmlApplicationEngine
 
 from bridges import importer_bridge
 from bridges import csv_bridge
+from bridges import storage_bridge
 
 app = QGuiApplication(sys.argv)
 engine = QQmlApplicationEngine()
